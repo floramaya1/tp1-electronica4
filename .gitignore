@@ -1,0 +1,3 @@
+# Crear el .gitignore
+echo "*.html
+output/" > .gitignore
